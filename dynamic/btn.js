@@ -14,6 +14,6 @@ export default function main(event, args) {
 
 
 export const meta = {
-  thoughts: "A click event listener is being generated to alert the greeting. The globals field is empty.",
-  expect: "A button with an onClick listener is required. No additional global variables or imports are necessary."
+  thoughts: "The prompt is straightforward and indicates that the user wants to display a simple greeting message using an alert box when a button is clicked.  The solution generates an event listener to display the alert message 'Hello user!'",
+  expect: "The generated code will display an alert with the message 'Hello user!' when the button is clicked. No additional elements or variables are required."
 }

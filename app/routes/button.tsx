@@ -14,7 +14,7 @@ import { firebaseConfig } from "~/utils";
 export default function Home() {
   const btn = (
     <AIButton
-      prompt="upn click greet the user using alert"
+      prompt="upon click greet the user using alert"
       filename="btn"
       listener="onClick"
       cacheResponse={false}
